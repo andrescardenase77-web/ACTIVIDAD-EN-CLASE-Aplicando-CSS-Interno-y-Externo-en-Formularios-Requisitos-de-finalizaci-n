@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXTERNO</title>
+    <link rel="stylesheet" href="../public/css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>FORMULARIO CON CSS EN UN ARCHIVO EXTERNO</h1>
+    </header>
+    <main>
+        <form action="server.html" method="get">
+            <div>
+                <label for="nombre">Ingresa tu nombre completo:</label>
+                <input type="text" id="nombre" name="nombre"  required placeholder="Andres Sebastian Cardenas Erazo">
+            </div>
+
+            <div>
+                 <label for="texto">Cuentame como te sientes:</label>
+                <textarea name="texto" id="texto" placeholder="Escribe detalladamente todo lo que te haya pasado en el dia y veras como desahogarte te hace bien"></textarea>
+            </div>
+
+           <div>
+                <label for="">Selecciona las universidades que te llaman la atencion:</label>
+                <select name="sel" id="sel" multiple size="2" autofocus>
+                    <option value="UCE">Universidad Central del Ecuador-UCE</option>
+                    <option value="ESPE" selected>Universidad de las Fuerzas Armadas-ESPE</option >
+                    <option value="EPN">Escuela Politecnica Nacional-EPN</option>
+                    <option value="PUCE">Pontifica Universidad Catolica del Ecuador</option>
+                </select>
+           </div>
+
+            <div>
+                <label for="si">Desea recibir promociones a su correo?</label>
+                <input type="checkbox" id="si" name="promocion" value="si" checked>
+            </div>
+
+            <fieldset>
+                <legend>Que tipo de programador se considera?</legend>
+                <label for="senior">SENIOR</label>
+                <input type="radio" id="senior" name="tipo_programador" value="senior" >
+                <label for="junior">JUNIOR</label>
+                <input type="radio" id="junior" name="tipo_programador" value="junior">
+            </fieldset>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+    <footer>
+        <p>Formulario elaborado por Andres Cardenas, todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
